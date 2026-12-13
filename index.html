@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمود محمد — محلل بيانات</title>
+<meta name="description" content="محلل بيانات: أحوّل الملفات المتفرقة إلى تقرير واحد واضح ولوحة متابعة، بدون أرقام مخمّنة.">
+<style>
+  :root{--ink:#1b2430;--muted:#64717f;--line:#e6eaef;--bg:#f7f9fb;--green:#1f6f5c;--blue:#2b4c7e;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+  header{border-bottom:1px solid var(--line);background:#fff}
+  .nav{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0;flex-wrap:wrap}
+  .nav .brand{font-weight:700;font-size:17px}
+  .nav nav{display:flex;gap:20px;font-size:14.5px}
+  .hero{padding:56px 0 42px}
+  .hero h1{margin:0 0 10px;font-size:38px;line-height:1.3;letter-spacing:-.4px}
+  .hero .lead{margin:0;font-size:19px;color:#2c3948;max-width:640px}
+  .hero .meta{margin-top:14px;font-size:14.5px;color:var(--muted)}
+  .btns{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 22px;border-radius:10px;font-size:15px;font-weight:700;border:1px solid var(--green);background:var(--green);color:#fff}
+  .btn.ghost{background:#fff;color:var(--green)}
+  .btn:hover{text-decoration:none;opacity:.92}
+  section{padding:34px 0}
+  h2.sec{font-size:22px;margin:0 0 4px}
+  p.sech{margin:0 0 22px;color:var(--muted);font-size:15px}
+  .grid{display:grid;gap:14px}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.8}
+  .work{padding:0;overflow:hidden;display:flex;flex-direction:column}
+  .work img{width:100%;display:block;border-bottom:1px solid var(--line);background:#fff}
+  .work .body{padding:16px 18px 18px}
+  .work .links{display:flex;gap:16px;margin-top:12px;font-size:14px;font-weight:700}
+  .tools{display:flex;gap:10px;flex-wrap:wrap}
+  .tag{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-size:14px;color:#33414f}
+  .how{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .how .n{font-weight:700;color:var(--green);font-size:13px}
+  footer{border-top:1px solid var(--line);background:#fff;margin-top:20px;padding:26px 0 34px;font-size:14px;color:var(--muted)}
+  footer .fl{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:8px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">محمود محمد</div>
+    <nav>
+      <a href="#works">أعمالي</a>
+      <a href="#tools">الأدوات</a>
+      <a href="#how">طريقة الشغل</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <h1>بأحوّل ملفاتك المتفرقة إلى تقرير واحد واضح تقدر تقرر منه</h1>
+  <p class="lead">أنا محمود، محلل بيانات. بستلم الملفات من مصادرها المختلفة، أنظّفها وأدمجها، وأطلع منها مخرج واحد: لوحة متابعة، أو تقرير عربي جاهز للإدارة، أو سكربت يحدّث نفسه كل أسبوع.</p>
+  <p class="meta">Excel · Google Sheets · Python (pandas) · تقارير عربية · رسوم ولوحات</p>
+  <div class="btns">
+    <a class="btn" href="https://mostaql.com/u/mhamoud2027">حسابي على مستقل</a>
+    <a class="btn ghost" href="#works">شوف الأعمال</a>
+  </div>
+</div>
+
+<section id="works">
+  <div class="wrap">
+    <h2 class="sec">أعمال مختارة</h2>
+    <p class="sech">ثلاثة نماذج كاملة، كل واحد فيها الملف والكود والمعاينة. البيانات تجريبية في كلها.</p>
+    <div class="grid g3">
+
+      <article class="card work">
+        <img src="chart-seasonal.svg" alt="رسم الكميات الأسبوعية على مدار الموسم">
+        <div class="body">
+          <h3>لوحة متابعة موسمية</h3>
+          <p>لوحة تفاعلية لموسم كامل: أربعة مؤشرات، فلتر للموقع يغيّر كل الأرقام، ورسم أسبوعي للمستلم مقابل المعبأ ونسبة المرفوض.</p>
+          <div class="links">
+            <a href="dashboard.html">معاينة مباشرة</a>
+            <a href="https://github.com/amadept-svg/seasonal-dashboard">الكود على GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card work">
+        <img src="chart-quality.svg" alt="رسم أعطال الملفات الخام قبل التنظيف">
+        <div class="body">
+          <h3>تنظيف ودمج الملفات</h3>
+          <p>ثلاثة ملفات بأسماء أعمدة ووحدات وصيغ تواريخ مختلفة، بتطلع في ملف واحد نضيف مع تقرير جودة بعدد كل حالة اتصلحت.</p>
+          <div class="links">
+            <a href="cleanup.html">قبل / بعد</a>
+            <a href="https://github.com/amadept-svg/data-entry-cleanup">الكود على GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card work">
+        <img src="chart-executive.svg" alt="رسم شهري للمستلم مقابل المعبأ">
+        <div class="body">
+          <h3>تقرير عربي للإدارة</h3>
+          <p>تقرير من صفحتين: ملخص تنفيذي، أربعة مؤشرات، رسم واحد، وقراءة للأرقام تنتهي بتوصية واحدة واضحة.</p>
+          <div class="links">
+            <a href="report.html">التقرير كامل</a>
+            <a href="https://github.com/amadept-svg/arabic-report">الكود على GitHub</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <h2 class="sec">الأدوات</h2>
+    <p class="sech">اللي بشتغل بيه فعلاً في التسليم اليومي.</p>
+    <div class="tools">
+      <span class="tag">Excel — جداول محورية</span>
+      <span class="tag">Google Sheets</span>
+      <span class="tag">Python — pandas</span>
+      <span class="tag">تنظيف ودمج البيانات</span>
+      <span class="tag">رسوم ولوحات متابعة</span>
+      <span class="tag">تقارير عربية جاهزة للإدارة</span>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2 class="sec">طريقة الشغل</h2>
+    <p class="sech">قبل أي شغل، وبعده.</p>
+    <div class="how">
+      <div class="card"><div class="n">1</div><h3>بأسأل قبل ما أبدأ</h3><p>مين اللي هيقرا التقرير، وإيه القرار اللي هياخده؟ عشان المخرج يطلع على قد الاستخدام مش على قد البيانات.</p></div>
+      <div class="card"><div class="n">2</div><h3>مفيش رقم مخمّن</h3><p>أي قيمة مش واضحة في الملف بوقف وأسأل، وبعلّم الناقص بوضوح بدل ما أكمّله من عندي.</p></div>
+      <div class="card"><div class="n">3</div><h3>بتشوف النسخة الأولى</h3><p>التسليم عادة من يومين لخمسة أيام حسب حجم البيانات، وبتشوف أول نسخة قبل ما نعتبرها خلصت.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="fl">
+      <a href="https://mostaql.com/u/mhamoud2027">حسابي على مستقل</a>
+      <a href="https://mostaql.com/u/mhamoud2027/portfolio">معرض الأعمال</a>
+      <a href="https://github.com/amadept-svg">GitHub</a>
+    </div>
+    <div>كل البيانات في الأعمال المعروضة هنا تجريبية ومُولّدة للعرض فقط، ولا تمثل أي جهة حقيقية.</div>
+  </div>
+</footer>
+
+</body>
+</html>
